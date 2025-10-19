@@ -22,7 +22,7 @@ function App() {
           count is {count}
         </button>
         <p>
-          Edit <code>src/App.tsxssss</code> and save to test HMR
+          Edit <code>src/App.tsxssssdd</code> and save to test HMR
         </p>
       </div>
       <p className="read-the-docs">
